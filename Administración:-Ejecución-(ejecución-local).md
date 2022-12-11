@@ -72,7 +72,7 @@ Si se deseara ejecutar el ambiente en forma de ​daemon​, el segundo comando 
 
 Para ejecutar las pruebas que vienen incluidas con la aplicación, pueden ejecutarse los siguientes comandos:
 
-`docker exec -u root -it auth-server-flask sh -c "coverage run --omit */virtualenv/*,*/usr/* -m unittest tests/*.py -v"`
+`docker exec -u root -it auth-server-flask sh -c "coverage run --omit */virtualenv/*,*/usr/* -m unittest tests/*.py -v"`  
 `docker exec -u root -it auth-server-flask sh -c "coverage report"`
 
 Esquemáticamente, a nivel ambiente, el resultado obtenido será:
