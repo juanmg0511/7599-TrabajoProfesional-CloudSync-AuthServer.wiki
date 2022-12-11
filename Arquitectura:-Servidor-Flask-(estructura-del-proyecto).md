@@ -32,7 +32,8 @@ Su estructura es:
 ├── mongoinit
 │   └── mongoinit.sh
 ├── openapi3_0
-│   └── openapi3_0.json
+│   ├── openapi3_0.json
+│   └── openapi3_0.yaml
 ├── requirements.txt
 ├── runtime.txt
 ├── setup.py
@@ -73,5 +74,5 @@ Su estructura es:
     ├── test_swagger_data.py
     └── test_users.py
 
-9 directories, 53 files
+9 directories, 54 files
 ```
