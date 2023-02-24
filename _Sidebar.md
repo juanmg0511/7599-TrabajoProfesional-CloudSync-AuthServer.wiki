@@ -1,7 +1,7 @@
 # [Home][#]
 ## Navegación
 * [Wiki General Documentación][wiki-doc]
-* [Wiki Juego Roguelike: "Escape from NODNOL"][wiki-jue]
+* [Wiki Juego Roguelike][wiki-jue]
 * [Wiki FIUBA CloudSync: AuthServer][wiki-aus]
 * [Wiki FIUBA CloudSync: AppServer][wiki-aps]
 * [Wiki FIUBA CloudSync: Web Admin][wiki-waa]
